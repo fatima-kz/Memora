@@ -24,12 +24,17 @@
       "permissions": [
         "android.permission.RECORD_AUDIO",
         "android.permission.READ_EXTERNAL_STORAGE",
-        "android.permission.CAMERA"
+        "android.permission.CAMERA",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.CAMERA",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
       ]
     },
     "extra": {
       "eas": {
-        "projectId": ""
+        "projectId": "1cf91573-dad1-4cea-b176-7b32293ee75c"
       }
     },
     "runtimeVersion": {
@@ -37,6 +42,9 @@
     },
     "plugins": [
       "expo-audio"
-    ]
+    ],
+    "updates": {
+      "url": "https://u.expo.dev/1cf91573-dad1-4cea-b176-7b32293ee75c"
+    }
   }
 }
