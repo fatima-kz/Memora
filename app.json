@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Memora",
+    "slug": "memora",
+    "scheme": "memora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0B0F"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.memora.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Memora records voice notes so you can talk to your life.",
+        "NSPhotoLibraryUsageDescription": "Memora lets you attach photos to memories.",
+        "NSCameraUsageDescription": "Memora lets you take photos for memories."
+      }
+    },
+    "android": {
+      "package": "com.memora.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.CAMERA"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "plugins": [
+      "expo-audio"
+    ]
+  }
+}

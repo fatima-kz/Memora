@@ -1,0 +1,22 @@
+project_id = "memora"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+
+[db]
+enabled = true
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[functions.process-memory]
+verify_jwt = true
+
+[functions.chat]
+verify_jwt = true
+
+[functions.daily-summary]
+verify_jwt = true
